@@ -1,0 +1,16 @@
+title: Example Cloud
+description: A neutral example software-as-a-service site for jekyll-theme-modootoday.
+lang: en
+remote_theme: modootoday/jekyll-theme-modootoday@v1.8.2
+plugins: [jekyll-remote-theme]
+markdown: kramdown
+sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
+kramdown: {input: GFM, syntax_highlighter: rouge}
+permalink: pretty
+# A logo from the modootoday mark (or a path to your own image): modootoday: {logo: brand}
+exclude: [Gemfile, Gemfile.lock, README.md]
+modootoday:
+  # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
+  favicon: brand
+defaults:
+  - {scope: {path: ""}, values: {layout: doc}}

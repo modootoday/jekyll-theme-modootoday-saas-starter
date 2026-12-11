@@ -1,0 +1,18 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Product
+    items:
+      - {title: Analytics, url: /features/analytics/}
+      - {title: Sharing, url: /features/sharing/}
+      - {title: Pricing, url: /pricing/}
+      - {title: Roadmap, url: /roadmap/}
+  - title: Company
+    items:
+      - {title: Customers, url: /customers/}
+      - {title: Contact, url: /contact/}
+      - {title: Brand, url: /brand/}
+  - title: Legal
+    items:
+      - {title: Privacy, url: /privacy/}
+      - {title: Security, url: /security/}
+copyright: © Example Cloud
