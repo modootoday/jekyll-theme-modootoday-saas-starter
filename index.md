@@ -2,6 +2,7 @@
 title: Example Cloud
 description: Example Cloud keeps a team's reports in one place, shares them with a link and tells everyone when a number changes.
 layout: wide
+pagination: false
 ---
 # Reports your whole team can read
 
