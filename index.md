@@ -1,15 +1,15 @@
 ---
 title: Example Cloud
 description: Example Cloud keeps a team's reports in one place, shares them with a link and tells everyone when a number changes.
-layout: wide
+layout: home
 pagination: false
+hero:
+  title: Reports your whole team can read
+  text: Example Cloud keeps your reports in one place, shares them with a link and tells you when a number moves.
+  actions:
+    - {label: Start free, url: /pricing/}
+    - {label: See the features, url: /features/analytics/}
 ---
-# Reports your whole team can read
-
-Example Cloud keeps your reports in one place, shares them with a link and tells you when a number moves.
-
-[Start free](pricing/) [See the features](features/analytics/)
-
 | Plan | Reports | Shared links | Alerts | Support |
 |---|---|---|---|---|
 | Free | 3 | 10 a month | none | community |

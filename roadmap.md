@@ -7,4 +7,4 @@ items:
   - {title: "Comments on charts", status: next}
   - {title: "An offline mode for the mobile app", status: later}
 ---
-Plans change; dates are not promises.
+Have an idea for the list? [Tell us](../contact/).
