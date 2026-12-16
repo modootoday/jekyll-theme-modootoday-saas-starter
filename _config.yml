@@ -2,7 +2,7 @@ title: Example Cloud
 description: A neutral example software-as-a-service site for jekyll-theme-modootoday.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v1.12.0
-plugins: [jekyll-remote-theme]
+plugins: [jekyll-remote-theme, jekyll-sitemap]
 markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
@@ -14,5 +14,7 @@ modootoday:
   preset: product
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # The brand color the Brand page lists; links, buttons and focus rings follow it.
+  color: {accent: "#2563eb"}
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
