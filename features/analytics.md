@@ -15,10 +15,6 @@ sources:
 ---
 Every dashboard also renders as a semantic HTML table, so reports remain readable, searchable and printable without JavaScript.
 
-## Architecture overview
-
-![Example Cloud reporting architecture showing sources flowing through encrypted ingestion and the isolated reporting engine to dashboards, shared links, alerts, and audit logs](../assets/images/architecture.svg)
-
 ## Supported data connectors
 
 | Source type | Connection method | Default refresh | Max upload / query window |
@@ -34,5 +30,9 @@ Every dashboard also renders as a semantic HTML table, so reports remain readabl
 | Refresh interval | 15 minutes | 5 minutes | 5 minutes |
 | Alert evaluation | Manual check | Email digest | Email and chat alerts |
 | Table export | Print view | CSV | CSV and audit log export |
+
+## Architecture overview
+
+![Example Cloud reporting architecture showing sources flowing through encrypted ingestion and the isolated reporting engine to dashboards, shared links, alerts, and audit logs](../assets/images/architecture.svg)
 
 These figures describe the illustrative product specification of the Example Cloud starter template.
