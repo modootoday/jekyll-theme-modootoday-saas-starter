@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Example Cloud reporting architecture</title>
+  <desc id="arch-desc">Data flows from spreadsheets, databases, and CSV uploads through an encrypted ingestion and normalization layer into the live reporting engine, then out to accessible dashboards, expiring shared links, alerts, and the audit log.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="360" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="40" y="42" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#2563eb">ARCHITECTURE OVERVIEW</text>
+  <text x="40" y="66" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#18181b">From raw data sources to shared, auditable reports</text>
+
+  <!-- Column labels -->
+  <text x="115" y="102" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#64748b">1. SOURCES</text>
+  <text x="335" y="102" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#64748b">2. INGESTION</text>
+  <text x="550" y="102" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#64748b">3. ENGINE</text>
+  <text x="760" y="102" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#64748b">4. DELIVERY</text>
+
+  <!-- Sources -->
+  <rect x="40" y="122" width="150" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="115" y="146" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">Spreadsheets</text>
+  <text x="115" y="164" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Read-only sync</text>
+
+  <rect x="40" y="190" width="150" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="115" y="214" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">SQL Databases</text>
+  <text x="115" y="232" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">TLS 1.3 replica</text>
+
+  <rect x="40" y="258" width="150" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="115" y="282" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">CSV Uploads</text>
+  <text x="115" y="300" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Schema checked</text>
+
+  <!-- Connectors 1 -> 2 -->
+  <path d="M 190 149 L 222 149 L 222 204 L 252 204" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 190 217 L 252 217" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 190 285 L 222 285 L 222 230 L 252 230" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+
+  <!-- Ingestion -->
+  <rect x="256" y="160" width="158" height="114" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="1.75"/>
+  <rect x="256" y="160" width="158" height="6" rx="3" fill="#2563eb"/>
+  <text x="335" y="196" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#18181b">Sync &amp; Normalize</text>
+  <text x="335" y="218" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">5-min refresh cycle</text>
+  <text x="335" y="236" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">Type validation</text>
+  <text x="335" y="254" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#475569">Encrypted at rest</text>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 414 217 L 467 217" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+
+  <!-- Engine -->
+  <rect x="471" y="140" width="158" height="154" rx="12" fill="#18181b"/>
+  <text x="550" y="176" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Reporting Engine</text>
+  <line x1="495" y1="192" x2="605" y2="192" stroke="#3f3f46" stroke-width="1"/>
+  <text x="550" y="216" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#e4e4e7">Tenant isolation</text>
+  <text x="550" y="236" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#e4e4e7">Delta change alerts</text>
+  <text x="550" y="256" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#e4e4e7">Accessible tables</text>
+  <text x="550" y="276" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#93c5fd">Link policy &amp; expiry</text>
+
+  <!-- Connectors 3 -> 4 -->
+  <path d="M 629 194 L 657 194 L 657 149 L 680 149" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 629 217 L 680 217" fill="none" stroke="#2563eb" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 629 240 L 657 240 L 657 285 L 680 285" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+
+  <!-- Delivery -->
+  <rect x="684" y="122" width="156" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="762" y="146" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">Dashboards</text>
+  <text x="762" y="164" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Charts + HTML tables</text>
+
+  <rect x="684" y="190" width="156" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="762" y="214" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">Shared Links</text>
+  <text x="762" y="232" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Expiring &amp; revocable</text>
+
+  <rect x="684" y="258" width="156" height="54" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25"/>
+  <text x="762" y="282" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#18181b">Alerts &amp; Audit</text>
+  <text x="762" y="300" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Email, chat &amp; logs</text>
+
+  <!-- Footer legend note -->
+  <text x="40" y="340" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">Illustrative architecture diagram for the Example Cloud SaaS starter template.</text>
+</svg>
