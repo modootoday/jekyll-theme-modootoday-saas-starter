@@ -18,7 +18,8 @@ hero:
 
 ## Read more
 
-- [Analytics](features/analytics/): dashboards from the data you already have.
-- [Sharing](features/sharing/): one link, with the access you choose.
-- [Customers](customers/): how teams use Example Cloud.
+- [Analytics](features/analytics/): dashboards from spreadsheets, databases and CSV uploads, with an architecture overview.
+- [Sharing](features/sharing/): one link, with expiration rules, download limits and an audit trail.
+- [Customers](customers/): how Northwind cut weekly reporting from a full day to an hour.
+- [Security](security/): encryption, tenant isolation, retention controls and vulnerability disclosure.
 - [Changelog](changelog/) and [roadmap](roadmap/): what changed and what comes next.
