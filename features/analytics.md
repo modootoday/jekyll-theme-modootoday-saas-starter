@@ -17,7 +17,7 @@ Every dashboard also renders as a semantic HTML table, so reports remain readabl
 
 ## Architecture overview
 
-![Example Cloud reporting architecture showing sources flowing through encrypted ingestion and the isolated reporting engine to dashboards, shared links, alerts, and audit logs](../assets/images/architecture.svg){: width="880" height="360" }
+![Example Cloud reporting architecture showing sources flowing through encrypted ingestion and the isolated reporting engine to dashboards, shared links, alerts, and audit logs](../assets/images/architecture.svg)
 
 ## Supported data connectors
 
