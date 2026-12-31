@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="saas-hero" shape-rendering="geometricPrecision">
+  <title id="saas-hero">Example Cloud reporting dashboard with live metrics, trend chart, and team change alerts</title>
+  <rect x="1" y="1" width="958" height="538" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="34" y="34" width="892" height="472" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="34" y="34" width="204" height="472" rx="14" fill="#f1f5f9"/>
+  <rect x="224" y="34" width="14" height="472" fill="#f1f5f9"/>
+  <line x1="238" y1="34" x2="238" y2="506" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="58" y="60" width="28" height="28" rx="8" fill="#2563eb"/>
+  <rect x="65" y="74" width="5" height="9" rx="1.5" fill="#ffffff"/>
+  <rect x="73" y="69" width="5" height="14" rx="1.5" fill="#bfdbfe"/>
+  <text x="96" y="79" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Example Cloud</text>
+  <rect x="54" y="114" width="164" height="34" rx="8" fill="#dbeafe"/>
+  <text x="72" y="136" fill="#1d4ed8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">Analytics</text>
+  <text x="72" y="176" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Shared links</text>
+  <text x="72" y="212" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Change alerts</text>
+  <text x="72" y="248" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Audit trail</text>
+  <text x="72" y="284" fill="#475569" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Security</text>
+  <rect x="54" y="424" width="164" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="68" y="447" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">TEAM PLAN</text>
+  <text x="68" y="468" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">50 live reports</text>
+
+  <text x="272" y="78" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Weekly reporting overview</text>
+  <rect x="774" y="57" width="120" height="30" rx="15" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <circle cx="792" cy="72" r="4" fill="#2563eb"/>
+  <text x="804" y="76" fill="#1d4ed8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700">Shared link</text>
+
+  <rect x="272" y="108" width="194" height="86" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="290" y="134" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">REPORTS UPDATED</text>
+  <text x="290" y="170" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">48</text>
+  <rect x="352" y="152" width="56" height="22" rx="11" fill="#dcfce7"/>
+  <text x="380" y="167" text-anchor="middle" fill="#166534" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="700">+12%</text>
+
+  <rect x="484" y="108" width="194" height="86" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="502" y="134" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">ALERTS SENT</text>
+  <text x="502" y="170" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">19</text>
+  <rect x="562" y="152" width="84" height="22" rx="11" fill="#dbeafe"/>
+  <text x="604" y="167" text-anchor="middle" fill="#1d4ed8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="700">realtime</text>
+
+  <rect x="696" y="108" width="198" height="86" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="714" y="134" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">TIME SAVED</text>
+  <text x="714" y="170" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">7h</text>
+  <text x="758" y="168" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12">per week</text>
+
+  <rect x="272" y="216" width="622" height="194" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="294" y="246" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700">Revenue &amp; conversion trend</text>
+  <text x="872" y="246" text-anchor="end" fill="#64748b" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11">Q1 - Q4</text>
+  <line x1="296" y1="274" x2="870" y2="274" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="296" y1="314" x2="870" y2="314" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="296" y1="354" x2="870" y2="354" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="296" y1="392" x2="870" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="318" y="340" width="38" height="52" rx="6" fill="#bfdbfe"/>
+  <rect x="382" y="316" width="38" height="76" rx="6" fill="#93c5fd"/>
+  <rect x="446" y="328" width="38" height="64" rx="6" fill="#93c5fd"/>
+  <rect x="510" y="294" width="38" height="98" rx="6" fill="#60a5fa"/>
+  <rect x="574" y="304" width="38" height="88" rx="6" fill="#60a5fa"/>
+  <rect x="638" y="276" width="38" height="116" rx="6" fill="#3b82f6"/>
+  <rect x="702" y="286" width="38" height="106" rx="6" fill="#3b82f6"/>
+  <rect x="766" y="264" width="38" height="128" rx="6" fill="#2563eb"/>
+  <rect x="822" y="270" width="38" height="122" rx="6" fill="#1d4ed8"/>
+  <polyline points="337,334 401,310 465,320 529,288 593,298 657,270 721,280 785,258 841,264" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="785" cy="258" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+
+  <rect x="272" y="428" width="622" height="54" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <circle cx="298" cy="455" r="7" fill="#2563eb"/>
+  <text x="318" y="459" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Number moved: Q4 renewals crossed 94.2% — alert sent to team channel</text>
+  <text x="872" y="459" text-anchor="end" fill="#1d4ed8" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="700">2m ago</text>
+</svg>
