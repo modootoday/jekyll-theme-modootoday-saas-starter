@@ -9,6 +9,11 @@ hero:
   actions:
     - {label: Start free, url: /pricing/}
     - {label: See the features, url: /features/analytics/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Cloud reporting dashboard with live metrics, trend chart, and team change alerts"
+    width: 960
+    height: 540
 ---
 | Plan | Reports | Shared links | Alerts | Support |
 |---|---|---|---|---|
